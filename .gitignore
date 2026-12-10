@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Raw third-party data (download it yourself, see README)
+part-b-study1-engagement/data/
+part-b-study2-algorithmic-audit/dataset/
+
+# macOS / Office
+.DS_Store
+~$*

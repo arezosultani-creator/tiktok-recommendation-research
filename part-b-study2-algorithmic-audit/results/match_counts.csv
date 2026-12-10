@@ -1,0 +1,17 @@
+experiment,account,matching_videos,total_videos,percent_matching
+18,experiment,404,1027,39.34
+18,control,258,1024,25.2
+22,experiment,245,810,30.25
+22,control,248,1031,24.05
+28,experiment,49,975,5.03
+28,control,27,1030,2.62
+29,experiment,28,1035,2.71
+29,control,11,725,1.52
+39,experiment,218,774,28.17
+39,control,136,1034,13.15
+40,experiment,206,1031,19.98
+40,control,69,644,10.71
+41,experiment,121,1139,10.62
+41,control,216,1216,17.76
+42,experiment,288,1028,28.02
+42,control,148,878,16.86
